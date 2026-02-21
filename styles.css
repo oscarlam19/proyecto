@@ -1,0 +1,376 @@
+/* ======================
+   VARIABLES
+====================== */
+:root {
+    --rosa-pastel: #F6C1CC;
+    --lavanda: #E6D9FF;
+    --verde-menta: #DFF5EA;
+    --beige-claro: #FFF6ED;
+    --gris-suave: #4a4a4a;
+    --blanco: #FFFFFF;
+    --gris: #333333;
+}
+
+/* ======================
+   RESET
+====================== */
+html {
+    box-sizing: border-box;
+    font-size: 62.5%;
+}
+
+*, *::before, *::after {
+    box-sizing: inherit;
+}
+
+body {
+    margin: 0;
+    font-family: "Raleway", sans-serif;
+    font-size: 1.6rem;
+    background-color: var(--beige-claro);
+    color: var(--gris-suave);
+    line-height: 1.8;
+}
+
+img {
+    width: 100%;
+    display: block;
+}
+
+/* ======================
+   TIPOGRAFÍA
+====================== */
+h1, h2, h3 {
+    font-family: "Playfair Display", serif;
+    margin-bottom: 2rem;
+}
+
+h1 { font-size: 3.6rem; }
+h2 { font-size: 2.8rem; }
+h3 { font-size: 2rem; }
+
+/* ======================
+   UTILIDADES
+====================== */
+.container {
+    width: 90%;
+    max-width: 120rem;
+    margin: 0 auto;
+    padding: 4rem 0;
+}
+
+/* ======================
+   BOTONES
+====================== */
+.btn {
+    display: inline-block;
+    width: 100%;
+    padding: 1.2rem 3rem;
+    border-radius: 3rem;
+    font-weight: 700;
+    text-decoration: none;
+    text-align: center;
+    cursor: pointer;
+    transition: all 0.3s ease;
+    border: none;
+}
+
+.btn-primary {
+    background-color: var(--verde-menta);
+    color: var(--gris-suave);
+}
+
+.btn-primary:hover {
+    background-color: var(--lavanda);
+}
+
+.btn-whatsapp {
+    background-color: #25D366;
+    color: white;
+}
+
+.btn-whatsapp:hover {
+    background-color: #1ebe5d;
+}
+
+/* ======================
+   HEADER
+====================== */
+.site-header {
+    background-image: url("../img/header.png");
+    background-repeat: no-repeat;
+    background-size: 80%;
+    background-position: center;
+    text-align: center;
+    padding: 4rem 0 6rem;
+}
+
+.header-content {
+    transform: translateY(-2rem);
+}
+
+.slogan {
+    font-style: italic;
+    font-weight: 800;
+    letter-spacing: 0.1rem;
+    margin-top: 2rem;
+}
+
+/* ======================
+   NAVBAR
+====================== */
+.main-nav {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 1.5rem;
+    padding: 2rem 0;
+    background-color: var(--lavanda);
+}
+
+.main-nav a {
+    text-decoration: none;
+    font-weight: 600;
+    color: var(--gris-suave);
+}
+
+/* ======================
+   HERO / CTA
+====================== */
+.hero {
+    background-color: var(--gris);
+    padding: 6rem 2rem;
+    text-align: center;
+    color: var(--blanco);
+}
+
+/* ======================
+   ABOUT
+====================== */
+.about-brand {
+    padding: 6rem 0;
+}
+
+.about-grid {
+    display: grid;
+    grid-template-columns: 1fr;
+    gap: 3rem;
+}
+
+.about-text {
+    background-color: var(--blanco);
+    padding: 3rem;
+    border-radius: 2rem;
+}
+
+.about-logo {
+    background-color: var(--lavanda);
+    border-radius: 2rem;
+    height: 25rem;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+/* ======================
+   GRID BASE (Mobile)
+====================== */
+.grid-buy,
+.grid-products,
+.grid-trends {
+    display: grid;
+    grid-template-columns: 1fr;
+    gap: 3rem;
+    margin-top: 3rem;
+}
+
+/* ======================
+   CARDS
+====================== */
+.buy-card,
+.product-card,
+.trend-card {
+    background-color: var(--blanco);
+    border-radius: 2rem;
+    overflow: hidden;
+    text-align: center;
+    padding-bottom: 2rem;
+    transition: transform 0.3s ease;
+}
+
+/* ======================
+   IMÁGENES BIEN AJUSTADAS
+====================== */
+.buy-card img,
+.product-card img,
+.trend-card img {
+    aspect-ratio: 3 / 4;
+    object-fit: cover;
+}
+
+.buy-card:hover,
+.product-card:hover,
+.trend-card:hover {
+    transform: translateY(-0.8rem);
+}
+
+.price {
+    font-size: 2rem;
+    font-weight: 700;
+    margin: 1rem 0;
+}
+
+/* ======================
+   NEWSLETTER
+====================== */
+.newsletter {
+    background-color: var(--lavanda);
+    padding: 5rem 2rem;
+    text-align: center;
+    border-radius: 2rem;
+}
+
+.newsletter-form {
+    display: flex;
+    flex-direction: column;
+    gap: 1.5rem;
+    margin-top: 2rem;
+}
+
+.newsletter-form input {
+    padding: 1.2rem;
+    border-radius: 3rem;
+    border: none;
+}
+
+/* ======================
+   CONTACTO
+====================== */
+.contact-grid {
+    display: grid;
+    grid-template-columns: 1fr;
+    gap: 3rem;
+}
+
+.contact-box {
+    background-color: var(--blanco);
+    padding: 3rem;
+    border-radius: 2rem;
+}
+
+.contact-form {
+    display: flex;
+    flex-direction: column;
+    gap: 1.5rem;
+}
+
+.contact-form input,
+.contact-form textarea {
+    padding: 1.2rem;
+    border-radius: 1.5rem;
+    border: 1px solid #ddd;
+}
+
+/* ======================
+   FOOTER
+====================== */
+.site-footer {
+    text-align: center;
+    padding: 3rem;
+    background-color: var(--blanco);
+}
+
+/* ======================
+   TABLET
+====================== */
+@media (min-width: 768px) {
+
+    h1 { font-size: 4rem; }
+    h2 { font-size: 3.2rem; }
+
+    .btn {
+        width: auto;
+    }
+
+    .main-nav {
+        flex-direction: row;
+        justify-content: center;
+        gap: 4rem;
+    }
+
+    .about-grid {
+        grid-template-columns: 2fr 1fr;
+    }
+
+    .grid-buy,
+    .grid-products,
+    .grid-trends {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    .newsletter-form {
+        flex-direction: row;
+        justify-content: center;
+    }
+
+    .contact-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+}
+
+/* ======================
+   DESKTOP
+====================== */
+@media (min-width: 1024px) {
+
+    .grid-buy,
+    .grid-products,
+    .grid-trends {
+        grid-template-columns: repeat(3, 1fr);
+    }
+
+    .site-header {
+        background-size: 44%;
+    }
+
+    .header-content {
+        transform: translateY(-4rem);
+    }
+}
+/* ======================
+   NAV TOGGLE MOBILE
+====================== */
+
+.nav-toggle {
+    background: none;
+    border: none;
+    font-size: 3rem;
+    cursor: pointer;
+    display: block;
+}
+
+.nav-links {
+    display: none;
+    flex-direction: column;
+    gap: 1.5rem;
+    text-align: center;
+}
+
+.nav-links.active {
+    display: flex;
+}
+
+/* Tablet */
+@media (min-width: 768px) {
+
+    .nav-toggle {
+        display: none;
+    }
+
+    .nav-links {
+        display: flex;
+        flex-direction: row;
+        justify-content: center;
+        gap: 4rem;
+    }
+}
