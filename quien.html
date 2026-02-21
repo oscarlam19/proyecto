@@ -1,0 +1,108 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Quiénes Somos | Honey Clothes</title>
+
+    <!-- Normalize -->
+    <link rel="stylesheet" href="assets/css/normalize.css">
+
+    <!-- Styles -->
+    <link rel="stylesheet" href="assets/css/styles.css">
+</head>
+<body>
+
+    <!-- HEADER -->
+    <header class="site-header">
+        <div class="header-content">
+            <h1 class="brand">Quiénes Somos</h1>
+            <p class="slogan">La esencia de Honey Clothes</p>
+        </div>
+    </header>
+
+    <!-- NAV CON TOGGLE -->
+    <nav class="main-nav">
+        <button class="nav-toggle" id="navToggle">☰</button>
+
+        <div class="nav-links" id="navLinks">
+            <a href="index.html">Inicio</a>
+            <a href="colecciones.html">Colección</a>
+            <a href="tendencias.html">Tendencias</a>
+            <a href="quien.html">Quiénes Somos</a>
+            <a href="contacto.html">Contacto</a>
+        </div>
+    </nav>
+
+    <!-- MAIN -->
+    <main class="container">
+
+        <!-- HISTORIA -->
+        <section class="about-brand">
+            <div class="about-grid">
+
+                <div class="about-text">
+                    <h2>Nuestra Historia</h2>
+                    <p>
+                        Honey Clothes nace de la pasión por la moda, el detalle y la
+                        autenticidad. Comenzamos como un sueño pequeño, con la idea
+                        de crear prendas que reflejaran dulzura, elegancia y
+                        libertad.
+                    </p>
+
+                    <p>
+                        Cada diseño está pensado para mujeres reales, que buscan
+                        sentirse cómodas, seguras y fieles a su esencia.
+                    </p>
+                </div>
+
+                <div class="about-logo">
+                    <img src="assets/img/logo.png" alt="Logo Honey Clothes">
+                </div>
+
+            </div>
+        </section>
+
+        <!-- VALORES -->
+        <section class="values">
+            <h2>Nuestros Valores</h2>
+
+            <div class="grid-trends">
+
+                <article class="trend-card">
+                    <h3>Autenticidad</h3>
+                    <p>Creemos en ser fieles a quienes somos.</p>
+                </article>
+
+                <article class="trend-card">
+                    <h3>Cuidado</h3>
+                    <p>Atención a cada detalle y cada prenda.</p>
+                </article>
+
+                <article class="trend-card">
+                    <h3>Cercanía</h3>
+                    <p>Una marca creada con amor y cercanía.</p>
+                </article>
+
+            </div>
+        </section>
+
+    </main>
+
+    <!-- FOOTER -->
+    <footer class="site-footer">
+        <p>© 2026 Honey Clothes · Hecho con amor 🐝</p>
+    </footer>
+
+    <!-- TOGGLE JS -->
+    <script>
+        const toggle = document.getElementById('navToggle');
+        const links = document.getElementById('navLinks');
+
+        toggle.addEventListener('click', () => {
+            links.classList.toggle('active');
+        });
+    </script>
+
+</body>
+</html>

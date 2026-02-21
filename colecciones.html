@@ -1,0 +1,105 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Colecciones | Honey Clothes</title>
+
+    <!-- Normalize -->
+    <link rel="stylesheet" href="assets/css/normalize.css">
+
+    <!-- Styles -->
+    <link rel="stylesheet" href="assets/css/styles.css">
+</head>
+<body>
+
+    <!-- HEADER -->
+    <header class="site-header">
+        <div class="header-content">
+            <h1 class="brand">Colecciones</h1>
+            <p class="slogan">Elige tu estilo Honey</p>
+        </div>
+    </header>
+
+    <!-- NAV CON TOGGLE -->
+    <nav class="main-nav">
+        <button class="nav-toggle" id="navToggle">☰</button>
+
+        <div class="nav-links" id="navLinks">
+            <a href="index.html">Inicio</a>
+            <a href="colecciones.html">Colección</a>
+            <a href="tendencias.html">Tendencias</a>
+            <a href="quien.html">Quiénes Somos</a>
+            <a href="contacto.html">Contacto</a>
+        </div>
+    </nav>
+
+    <!-- MAIN -->
+    <main class="container">
+
+        <section class="buy-section">
+            <h2>Nuestra Colección</h2>
+
+            <div class="grid-buy">
+
+                <!-- PRODUCTO 1 -->
+                <article class="buy-card">
+                    <img src="assets/img/venta3.jpg" alt="Zapote Shirt">
+                    <h3>Zapote Shirt</h3>
+                    <p class="price">Q.620.00</p>
+                    <a
+                      href="https://wa.me/50255593796?text=Me%20interesa%20la%20Zapote%20Shirt"
+                      target="_blank"
+                      class="btn btn-whatsapp">
+                      Comprar por WhatsApp
+                    </a>
+                </article>
+
+                <!-- PRODUCTO 2 -->
+                <article class="buy-card">
+                    <img src="assets/img/venta4.jpg" alt="Blusa Cielo">
+                    <h3>Blusa Cielo</h3>
+                    <p class="price">Q.720.00</p>
+                    <a
+                      href="https://wa.me/50255593796?text=Me%20interesa%20la%20Blusa%20Cielo"
+                      target="_blank"
+                      class="btn btn-whatsapp">
+                      Comprar por WhatsApp
+                    </a>
+                </article>
+
+                <!-- PRODUCTO 3 -->
+                <article class="buy-card">
+                    <img src="assets/img/venta5.jpg" alt="Vestido Coral">
+                    <h3>Vestido Coral</h3>
+                    <p class="price">Q.320.00</p>
+                    <a
+                      href="https://wa.me/50255593796?text=Me%20interesa%20el%20Vestido%20Coral"
+                      target="_blank"
+                      class="btn btn-whatsapp">
+                      Comprar por WhatsApp
+                    </a>
+                </article>
+
+            </div>
+        </section>
+
+    </main>
+
+    <!-- FOOTER -->
+    <footer class="site-footer">
+        <p>© 2026 Honey Clothes</p>
+    </footer>
+
+    <!-- TOGGLE JS -->
+    <script>
+        const toggle = document.getElementById('navToggle');
+        const links = document.getElementById('navLinks');
+
+        toggle.addEventListener('click', () => {
+            links.classList.toggle('active');
+        });
+    </script>
+
+</body>
+</html>

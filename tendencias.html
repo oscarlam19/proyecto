@@ -1,0 +1,102 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Tendencias | Honey Clothes</title>
+
+    <!-- Normalize -->
+    <link rel="stylesheet" href="assets/css/normalize.css">
+
+    <!-- Styles -->
+    <link rel="stylesheet" href="assets/css/styles.css">
+</head>
+<body>
+
+    <!-- HEADER -->
+    <header class="site-header">
+        <div class="header-content">
+            <h1 class="brand">Tendencias</h1>
+            <p class="slogan">Estilos que inspiran</p>
+        </div>
+    </header>
+
+    <!-- NAV CON TOGGLE -->
+    <nav class="main-nav">
+        <button class="nav-toggle" id="navToggle">☰</button>
+
+        <div class="nav-links" id="navLinks">
+            <a href="index.html">Inicio</a>
+            <a href="colecciones.html">Colección</a>
+            <a href="tendencias.html">Tendencias</a>
+            <a href="quien.html">Quiénes Somos</a>
+            <a href="contacto.html">Contacto</a>
+        </div>
+    </nav>
+
+    <!-- MAIN -->
+    <main class="container">
+
+        <section class="trends-page">
+            <h2>Descubre nuestros estilos</h2>
+
+            <div class="grid-trends">
+
+                <article class="trend-card">
+                    <img src="assets/img/coleccion1.jpg" alt="Conjuntos en pareja">
+                    <h3>Conjuntos en Pareja</h3>
+                    <p>Estilo coordinado para momentos especiales.</p>
+                </article>
+
+                <article class="trend-card">
+                    <img src="assets/img/coleccion2.jpg" alt="Conjuntos entre amigas">
+                    <h3>Conjuntos entre Amigas</h3>
+                    <p>Colores y armonía para compartir juntas.</p>
+                </article>
+
+                <article class="trend-card">
+                    <img src="assets/img/coleccion3.jpg" alt="Estilo casual">
+                    <h3>Casual Dulce</h3>
+                    <p>Comodidad y suavidad para el día a día.</p>
+                </article>
+
+                <article class="trend-card">
+                    <img src="assets/img/coleccion4.jpg" alt="Estilo elegante">
+                    <h3>Elegancia Ligera</h3>
+                    <p>Perfecto para eventos y ocasiones especiales.</p>
+                </article>
+
+                <article class="trend-card">
+                    <img src="assets/img/coleccion5.jpg" alt="Conjuntos familiares">
+                    <h3>Familia Honey</h3>
+                    <p>Looks armoniosos para toda la familia.</p>
+                </article>
+
+                <article class="trend-card">
+                    <img src="assets/img/coleccion6.jpg" alt="Tendencia de temporada">
+                    <h3>Tendencia de Temporada</h3>
+                    <p>Colores y estilos que marcan el momento.</p>
+                </article>
+
+            </div>
+        </section>
+
+    </main>
+
+    <!-- FOOTER -->
+    <footer class="site-footer">
+        <p>© 2026 Honey Clothes · Inspirando tu estilo 🐝</p>
+    </footer>
+
+    <!-- TOGGLE JS -->
+    <script>
+        const toggle = document.getElementById('navToggle');
+        const links = document.getElementById('navLinks');
+
+        toggle.addEventListener('click', () => {
+            links.classList.toggle('active');
+        });
+    </script>
+
+</body>
+</html>
